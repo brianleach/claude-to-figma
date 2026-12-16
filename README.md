@@ -275,7 +275,7 @@ Per-milestone history (M1–M8 with verification gates and tags) is in
 
 ## Install
 
-**Requirements:** Node 20+, pnpm 9+, and the **Figma desktop app** (the
+**Requirements:** Node 22+, pnpm 9+, and the **Figma desktop app** (the
 browser app can't side-load plugins).
 
 ```bash
